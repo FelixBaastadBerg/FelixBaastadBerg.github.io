@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img" aria-label="A single network evaluation maps Gaussian noise directly onto several data modes, with guidance shifting the basin boundaries">
+  <g stroke="#64748b" stroke-opacity=".45" stroke-width="2" stroke-dasharray="5 7" fill="none">
+    <path d="M410 134 C 440 138, 470 136, 500 128"/>
+    <path d="M404 222 C 440 216, 476 216, 506 224"/>
+  </g>
+  <g fill="#64748b" opacity=".85">
+    <circle cx="112" cy="148" r="4"/><circle cx="140" cy="126" r="4"/><circle cx="106" cy="200" r="4"/>
+    <circle cx="152" cy="196" r="4"/><circle cx="128" cy="168" r="4"/><circle cx="96" cy="176" r="4"/>
+    <circle cx="146" cy="158" r="4"/><circle cx="118" cy="216" r="4"/><circle cx="160" cy="172" r="4"/>
+  </g>
+  <g fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round">
+    <path d="M176 160 C 250 110, 340 100, 418 110"/><path d="M406 101 l13 9 l-12 10"/>
+    <path d="M180 180 C 260 180, 340 172, 424 160"/><path d="M412 151 l13 8 l-11 11"/>
+    <path d="M176 200 C 250 250, 330 274, 400 274"/><path d="M388 265 l13 9 l-12 10"/>
+  </g>
+  <g fill="#059669">
+    <circle cx="446" cy="108" r="13" opacity=".85"/><circle cx="440" cy="92" r="5" opacity=".5"/><circle cx="462" cy="118" r="5" opacity=".5"/>
+    <circle cx="452" cy="160" r="9" opacity=".6"/>
+    <circle cx="426" cy="276" r="10" opacity=".7"/><circle cx="442" cy="290" r="4" opacity=".5"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#64748b">
+    <text x="84" y="272">noise</text>
+    <text x="214" y="88" fill="#2563eb">one step</text>
+    <text x="420" y="66">modes</text>
+  </g>
+</svg>
