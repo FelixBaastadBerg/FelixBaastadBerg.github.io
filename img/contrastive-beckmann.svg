@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img" aria-label="A one-step map sends noise to the matching data mode while a contrastive term pushes it away from mismatched image-label pairs">
+  <g fill="#64748b" opacity=".85">
+    <circle cx="112" cy="168" r="4"/><circle cx="138" cy="146" r="4"/><circle cx="104" cy="214" r="4"/>
+    <circle cx="150" cy="206" r="4"/><circle cx="128" cy="184" r="4"/><circle cx="94" cy="190" r="4"/>
+    <circle cx="146" cy="174" r="4"/><circle cx="120" cy="226" r="4"/>
+  </g>
+  <g fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round">
+    <path d="M170 180 C 250 140, 330 110, 404 110"/><path d="M392 101 l13 9 l-12 10"/>
+  </g>
+  <g fill="#059669">
+    <circle cx="436" cy="110" r="15" opacity=".85"/><circle cx="458" cy="96" r="5" opacity=".5"/><circle cx="452" cy="128" r="5" opacity=".5"/>
+  </g>
+  <g fill="#dc2626" opacity=".55">
+    <circle cx="420" cy="246" r="13"/><circle cx="444" cy="262" r="5"/><circle cx="400" cy="262" r="5"/>
+  </g>
+  <g fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 6" stroke-linecap="round" opacity=".8">
+    <path d="M396 232 C 360 214, 330 190, 316 160"/><path d="M312 174 l4 -14 l12 8"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#64748b">
+    <text x="84" y="270">noise</text>
+    <text x="222" y="104" fill="#2563eb">one step</text>
+    <text x="400" y="66">matched pair</text>
+    <text x="352" y="312" fill="#b91c1c">mismatched pair</text>
+  </g>
+</svg>

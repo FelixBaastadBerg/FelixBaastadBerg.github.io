@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Felix Baastad Berg — Machine Learning Research</title>
-  <meta name="description" content="Felix Baastad Berg — Aker Scholar and Fulbright Scholar. Research on brain-inspired neural networks, representation geometry, generative models, deep reinforcement learning and computational neuroscience." />
+  <meta name="description" content="Felix Baastad Berg — Aker Scholar and Fulbright Scholar, with papers at ICLR 2027 and NeurIPS 2025. Research on brain-inspired neural networks, representation geometry, generative models, deep reinforcement learning and computational neuroscience." />
   <link rel="canonical" href="https://felixbaastadberg.github.io/" />
 
   <!-- Social preview -->
@@ -61,7 +61,7 @@
     }
 
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth; scroll-padding-top:96px; -webkit-text-size-adjust:100%}
+    html{scroll-behavior:smooth; scroll-padding-top:76px; -webkit-text-size-adjust:100%}
     body{
       margin:0;
       background:var(--bg);
@@ -103,7 +103,7 @@
       transition:border-color .25s ease;
     }
     .nav.is-stuck{border-bottom-color:var(--line)}
-    .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px}
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; height:58px}
     .nav-brand{
       display:inline-flex; align-items:center; gap:11px;
       text-decoration:none; font-family:var(--display); font-weight:700;
@@ -140,7 +140,7 @@
     }
 
     /* ———————————————— Hero ———————————————— */
-    .hero{position:relative; padding:84px 0 60px; overflow:hidden}
+    .hero{position:relative; padding:34px 0 16px; overflow:hidden}
     .hero::before{
       content:""; position:absolute; inset:-46% -22% auto -22%; height:700px; z-index:0;
       pointer-events:none; filter:blur(10px);
@@ -159,12 +159,12 @@
       mask-image:radial-gradient(70% 60% at 46% 24%, #000 0%, transparent 78%);
     }
     .hero .wrap{position:relative; z-index:1}
-    .hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 268px; gap:60px; align-items:center}
+    .hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 210px; gap:44px; align-items:center}
 
     .eyebrow{
       font-family:var(--mono); font-size:12.5px; letter-spacing:.14em;
       text-transform:uppercase; color:var(--brand);
-      display:flex; align-items:center; gap:12px; margin:0 0 20px;
+      display:flex; align-items:center; gap:12px; margin:0 0 14px;
     }
     .eyebrow::after{content:""; height:1px; width:64px; background:linear-gradient(90deg,var(--brand),transparent)}
     /* once the label wraps, the trailing rule strands itself on line one */
@@ -172,15 +172,15 @@
 
     h1{
       margin:0; font-family:var(--display); font-weight:700;
-      font-size:clamp(40px, 6.6vw, 66px); line-height:1; letter-spacing:-.04em;
+      font-size:clamp(38px, 5.8vw, 58px); line-height:1; letter-spacing:-.04em;
     }
     .hero-role{
-      margin:20px 0 0; max-width:54ch;
-      font-size:clamp(16.5px,1.9vw,19px); line-height:1.6; color:var(--text-dim);
+      margin:14px 0 0; max-width:70ch;
+      font-size:clamp(16px,1.7vw,17.5px); line-height:1.58; color:var(--text-dim);
     }
     .hero-role strong{color:var(--text); font-weight:600}
 
-    .hero-links{display:flex; flex-wrap:wrap; gap:10px; margin-top:30px}
+    .hero-links{display:flex; flex-wrap:wrap; gap:9px; margin-top:18px}
     .chip{
       display:inline-flex; align-items:center; gap:8px;
       font-family:var(--mono); font-size:12.5px; text-decoration:none; color:var(--text-dim);
@@ -196,9 +196,17 @@
     }
     .chip.primary:hover{color:#fff; filter:brightness(1.06)}
 
+    /* —— News —— */
+    .news{list-style:none; margin:16px 0 0; padding:0; display:flex; flex-direction:column; gap:5px; max-width:76ch}
+    .news li{display:flex; gap:12px; align-items:baseline; font-size:14.4px; line-height:1.5; color:var(--text-dim)}
+    .news .when{font-family:var(--mono); font-size:11.5px; color:var(--brand); flex:0 0 66px; white-space:nowrap}
+    .news a{color:inherit; text-decoration:none; border-bottom:1px solid var(--line-strong)}
+    .news a:hover{color:var(--brand); border-bottom-color:var(--brand)}
+    .news strong{color:var(--text); font-weight:600}
+
     .portrait{position:relative; justify-self:end}
     .portrait img{
-      width:268px; height:auto; aspect-ratio:1/1;
+      width:210px; height:auto; aspect-ratio:1/1;
       object-fit:cover; object-position:center 22%;
       border-radius:22px; border:1px solid var(--line-strong); box-shadow:var(--shadow);
     }
@@ -208,7 +216,7 @@
       opacity:.16; filter:blur(28px);
     }
     @media (max-width:880px){
-      .hero{padding:52px 0 42px}
+      .hero{padding:28px 0 16px}
       .hero-grid{grid-template-columns:1fr; gap:34px}
       .portrait{justify-self:start; order:-1}
       .portrait img{width:136px; border-radius:18px}
@@ -216,22 +224,22 @@
     }
 
     /* ———————————————— Education ———————————————— */
-    .edu{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:60px}
+    .edu{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:22px}
     .edu-card{
       background:var(--panel); border:1px solid var(--line);
-      border-radius:var(--radius); padding:22px;
+      border-radius:var(--radius); padding:15px 17px;
       transition:border-color .22s ease, transform .22s ease, background .22s ease;
     }
     .edu-card:hover{border-color:var(--line-strong); transform:translateY(-3px); background:var(--panel-2)}
-    .edu-head{display:flex; align-items:center; gap:12px; margin-bottom:13px}
+    .edu-head{display:flex; align-items:center; gap:12px; margin-bottom:9px}
     .edu-head img{width:34px; height:34px; object-fit:contain; flex:0 0 auto; background:#fff; border-radius:9px; padding:4px; border:1px solid var(--line)}
     .edu-head .where{font-family:var(--display); font-weight:700; font-size:14.5px; line-height:1.25; letter-spacing:-.01em}
     .edu-head .when{font-family:var(--mono); font-size:11px; color:var(--faint)}
-    .edu-card p{margin:0; font-size:14.4px; line-height:1.62; color:var(--muted)}
+    .edu-card p{margin:0; font-size:13.8px; line-height:1.55; color:var(--muted)}
     .edu-card p strong{color:var(--text-dim); font-weight:600}
     .edu-card a{color:var(--brand); text-decoration:none; border-bottom:1px solid rgba(4,120,87,.35)}
     .edu-card a:hover{border-bottom-color:var(--brand)}
-    @media (max-width:880px){ .edu{grid-template-columns:1fr; margin-top:38px} }
+    @media (max-width:880px){ .edu{grid-template-columns:1fr; margin-top:22px} }
 
     /* ———————————————— Focus strip ———————————————— */
     .focus{
@@ -251,8 +259,9 @@
     @media (max-width:520px){ .focus{grid-template-columns:1fr} }
 
     /* ———————————————— Sections ———————————————— */
-    section[id]{padding:84px 0 8px; scroll-margin-top:88px}
-    .sec-head{display:flex; align-items:baseline; gap:16px; margin-bottom:36px}
+    section[id]{padding:40px 0 4px; scroll-margin-top:70px}
+    #research{padding-top:30px}
+    .sec-head{display:flex; align-items:baseline; gap:16px; margin-bottom:20px}
     .sec-head .idx{font-family:var(--mono); font-size:12.5px; color:var(--brand); letter-spacing:.08em}
     .sec-head h2{
       margin:0; font-family:var(--display); font-weight:700;
@@ -262,12 +271,12 @@
     .sec-head .count{font-family:var(--mono); font-size:12px; color:var(--faint)}
 
     /* ———————————————— Research ———————————————— */
-    .papers{display:flex; flex-direction:column; gap:16px}
+    .papers{display:flex; flex-direction:column; gap:12px}
     .paper{
       position:relative; overflow:hidden;
-      display:grid; grid-template-columns:250px minmax(0,1fr); gap:28px;
+      display:grid; grid-template-columns:220px minmax(0,1fr); gap:22px;
       background:var(--panel); border:1px solid var(--line);
-      border-radius:var(--radius); padding:20px;
+      border-radius:var(--radius); padding:16px;
       transition:border-color .22s ease, transform .22s ease, box-shadow .22s ease, background .22s ease;
     }
     .paper::before{
@@ -307,9 +316,9 @@
       margin:0 0 10px; font-family:var(--display); font-weight:500;
       font-size:19px; line-height:1.28; letter-spacing:-.02em;
     }
-    .paper p{margin:0 0 15px; font-size:14.6px; line-height:1.65; color:var(--muted)}
+    .paper p{margin:0 0 12px; font-size:14.4px; line-height:1.6; color:var(--muted)}
     .paper p em{color:var(--text-dim); font-style:italic}
-    .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 15px}
+    .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px}
     .tag{
       font-family:var(--mono); font-size:10.5px; color:var(--faint);
       border:1px solid var(--line); border-radius:6px; padding:3px 8px; background:var(--bg);
@@ -337,7 +346,7 @@
       content:""; position:absolute; left:6px; top:8px; bottom:8px; width:1px;
       background:linear-gradient(180deg,var(--brand),var(--line-strong) 14%,var(--line-strong) 86%,transparent);
     }
-    .job{position:relative; padding-bottom:36px}
+    .job{position:relative; padding-bottom:26px}
     .job:last-child{padding-bottom:6px}
     .job::before{
       content:""; position:absolute; left:-26px; top:7px;
@@ -359,7 +368,7 @@
     .honors{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
     .honor{
       background:var(--panel); border:1px solid var(--line);
-      border-radius:var(--radius); padding:22px;
+      border-radius:var(--radius); padding:18px;
       transition:border-color .22s ease, transform .22s ease, background .22s ease;
     }
     .honor:hover{border-color:var(--line-strong); transform:translateY(-3px); background:var(--panel-2)}
@@ -371,7 +380,7 @@
     @media (max-width:880px){ .honors{grid-template-columns:1fr} }
 
     /* ———————————————— Footer ———————————————— */
-    footer{margin-top:96px; border-top:1px solid var(--line); padding:28px 0 44px}
+    footer{margin-top:56px; border-top:1px solid var(--line); padding:24px 0 36px}
     .foot-inner{
       display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;
       font-family:var(--mono); font-size:12px; color:var(--faint);
@@ -424,6 +433,11 @@
               represent knowledge, from grid cells in reinforcement-learning agents to the geometry of grokking.
               I also enjoy research on <strong>generative models</strong>, such as one-step generators and transition flows.
             </p>
+            <ul class="news">
+              <li><span class="when">Dec 2026</span><span>Two papers accepted at <a href="#paper-iclr-id"><strong>ICLR 2027</strong></a>: <a href="#paper-iclr-id">intrinsic dimension</a> (first author) and <a href="#paper-iclr-cbm">Contrastive Beckmann Maps</a>.</span></li>
+              <li><span class="when">Dec 2026</span><span><a href="#paper-neurreps">Grokking geometry</a> paper (first author) at NeurReps @ NeurIPS, in PMLR.</span></li>
+              <li><span class="when">2025</span><span><a href="#paper-neurips"><strong>NeurIPS 2025</strong></a> paper with the Rajan Lab at Harvard. Now working with the lab on grid cells in RL agents.</span></li>
+            </ul>
             <div class="hero-links">
               <a class="chip primary" href="mailto:felix.berg@hotmail.no">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
@@ -494,15 +508,106 @@
           <span class="idx">01</span>
           <h2>Research</h2>
           <span class="rule" aria-hidden="true"></span>
-          <span class="count">9 selected</span>
+          <span class="count">11 selected</span>
         </div>
 
         <div class="papers">
 
+          <article class="paper reveal" id="paper-iclr-id">
+            <div class="paper-thumb" style="background-image:url('/img/id-two-scales.svg')"></div>
+            <div class="paper-body">
+              <p class="paper-meta"><span class="num">01</span> <span class="badge">Accepted</span> 2027 · ICLR · first author</p>
+              <h3>Intrinsic Dimension Reads Within-Class Structure Below the Class Size and Class-Mean Geometry Above It</h3>
+              <p>
+                Intrinsic dimension is used as a one-number summary of what a network has learned, but on labelled data it
+                measures one of two things, and the neighbour count decides which. Below the class size it reads the shape of
+                each class; above it, how the class means are laid out. On 178 ImageNet classifiers, changing only that count
+                flips the correlation between dimension and error from +0.80 to −0.66, and the switch holds across
+                architectures, self-supervised encoders and 26 language models.
+                <em>With Ulrik Unneberg, Shiyi Wang and Benjamin Dunn.</em>
+              </p>
+              <div class="tags"><span class="tag">intrinsic dimension</span><span class="tag">representation geometry</span><span class="tag">neural collapse</span><span class="tag">generalisation</span></div>
+              <div class="actions">
+                <a class="btn" href="https://openreview.net/forum?id=xmEZg1Pn0Q" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+                  OpenReview
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper reveal" id="paper-iclr-cbm">
+            <div class="paper-thumb" style="background-image:url('/img/contrastive-beckmann.svg')"></div>
+            <div class="paper-body">
+              <p class="paper-meta"><span class="num">02</span> <span class="badge">Accepted</span> 2027 · ICLR · with Harvard University</p>
+              <h3>Contrastive Beckmann Maps Improve One-step Generation</h3>
+              <p>
+                Classifier-free guidance combines velocity or score predictions, and a one-step map has neither. Contrastive
+                Beckmann Maps apply guidance to the probability current instead, pushing the map away from mismatched
+                image–label pairs during training while sampling still takes one network call. Fine-tuning for about 15% of
+                an epoch lowers one-step FID on ImageNet 256×256 from 20.8 to 6.1.
+                <em>With Ulrik Unneberg, Shiyi Wang, Cheuk Kit Lee, Yilun Du and Michael S. Albergo.</em>
+              </p>
+              <div class="tags"><span class="tag">one-step generation</span><span class="tag">optimal transport</span><span class="tag">guidance</span></div>
+              <div class="actions">
+                <a class="btn" href="https://openreview.net/forum?id=KgTCtyntyy" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+                  OpenReview
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper reveal" id="paper-neurips">
+            <div class="paper-thumb" style="background-image:url('/img/deep-behavior.svg')"></div>
+            <div class="paper-body">
+              <p class="paper-meta"><span class="num">03</span> <span class="badge">Published</span> 2025 · NeurIPS · Harvard University · Rajan Lab</p>
+              <h3>Deep RL Needs Deep Behavior Analysis</h3>
+              <p>
+                Two agents can earn the same return while solving the task in completely different ways, so a reward
+                curve says almost nothing about what a policy has learned. We show that model-free agents display
+                <em>implicit planning</em> in open-ended environments, and introduce a behavior-analysis toolkit that
+                reveals how policies reason and generalize.
+                <em>With Riley Simmons-Edler, Ryan P. Badman, Kanaka Rajan and others.</em>
+              </p>
+              <div class="tags"><span class="tag">JAX</span><span class="tag">reinforcement learning</span><span class="tag">HPC</span><span class="tag">statistics</span></div>
+              <div class="actions">
+                <a class="btn" href="https://arxiv.org/abs/2506.06981" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+                  arXiv
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper reveal" id="paper-neurreps">
+            <div class="paper-thumb" style="background-image:url('/img/grokking-geometry.svg')"></div>
+            <div class="paper-body">
+              <p class="paper-meta"><span class="num">04</span> <span class="badge">Accepted</span> 2026 · NeurReps @ NeurIPS · PMLR · first author</p>
+              <h3>Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry</h3>
+              <p>
+                Geometric statistics move sharply when networks grok, but a global measurement cannot say <em>what</em>
+                moved. Writing each activation as a class centroid plus a within-class residual and intervening on the
+                components separately shows that MST-based PH-dimension is driven largely by the centroid configuration,
+                while TwoNN goes invariant once its neighbours fall inside classes — so the two estimators can assign
+                opposite meanings to the same representational transition.
+              </p>
+              <div class="tags"><span class="tag">persistent homology</span><span class="tag">intrinsic dimension</span><span class="tag">grokking</span><span class="tag">neural collapse</span></div>
+              <div class="actions">
+                <a class="btn" href="/img/NeurReps2026_GrokkingGeometry.pdf" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+                  Paper
+                </a>
+                <a class="btn secondary" href="https://arxiv.org/abs/2612.02402" target="_blank" rel="noopener">arXiv</a>
+                <a class="btn secondary" href="https://github.com/FelixBaastadBerg/grokking-centroid-audit" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
           <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/beckmann-maps.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">01</span> <span class="badge alt">Preprint</span> 2026 · arXiv · with Harvard University</p>
+              <p class="paper-meta"><span class="num">05</span> <span class="badge alt">Preprint</span> 2026 · arXiv · with Harvard University</p>
               <h3>Scalable Beckmann Maps Improve One-step Generation</h3>
               <p>
                 The best image generators need dozens of network evaluations per sample. Scalable Beckmann Maps learn
@@ -528,32 +633,9 @@
           </article>
 
           <article class="paper reveal">
-            <div class="paper-thumb" style="background-image:url('/img/grokking-geometry.svg')"></div>
-            <div class="paper-body">
-              <p class="paper-meta"><span class="num">02</span> <span class="badge">Accepted</span> 2026 · NeurReps @ NeurIPS · to appear in PMLR · Imperial College London</p>
-              <h3>Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry</h3>
-              <p>
-                Geometric statistics move sharply when networks grok, but a global measurement cannot say <em>what</em>
-                moved. Writing each activation as a class centroid plus a within-class residual and intervening on the
-                components separately shows that MST-based PH-dimension is driven largely by the centroid configuration,
-                while TwoNN goes invariant once its neighbours fall inside classes — so the two estimators can assign
-                opposite meanings to the same representational transition.
-              </p>
-              <div class="tags"><span class="tag">persistent homology</span><span class="tag">intrinsic dimension</span><span class="tag">grokking</span><span class="tag">neural collapse</span></div>
-              <div class="actions">
-                <a class="btn" href="/img/NeurReps2026_GrokkingGeometry.pdf" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
-                  Paper
-                </a>
-                <a class="btn secondary" href="https://github.com/FelixBaastadBerg/grokking-centroid-audit" target="_blank" rel="noopener">Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/grokking-onset.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">03</span> <span class="badge">Conference talk</span> 2026 · Individual Study Option · Imperial College London</p>
+              <p class="paper-meta"><span class="num">06</span> <span class="badge">Conference talk</span> 2026 · Individual Study Option · Imperial College London</p>
               <h3>Predicting Grokking Onset from Intrinsic Training Metrics</h3>
               <p>
                 Can you tell a network is about to generalize without ever looking at test error? Tracking intrinsic
@@ -575,7 +657,7 @@
           <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/transition-flows.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">04</span> <span class="badge neutral">Thesis</span> 2026 · MSc Advanced Computing · Imperial College London</p>
+              <p class="paper-meta"><span class="num">07</span> <span class="badge neutral">Thesis</span> 2026 · MSc Advanced Computing · Imperial College London</p>
               <h3>Understanding and Improving Transition Flow: Conditional Prediction, Sampling Depth and Efficient Generation</h3>
               <p>
                 Transition Flow pairs a conditional normalising flow, which learns a full distribution of predictions
@@ -591,30 +673,9 @@
           </article>
 
           <article class="paper reveal">
-            <div class="paper-thumb" style="background-image:url('/img/deep-behavior.svg')"></div>
-            <div class="paper-body">
-              <p class="paper-meta"><span class="num">05</span> <span class="badge">Published</span> 2025 · NeurIPS · Harvard University</p>
-              <h3>Deep RL Needs Deep Behavior Analysis</h3>
-              <p>
-                Two agents can earn the same return while solving the task in completely different ways, so a reward
-                curve says almost nothing about what a policy has learned. We show that model-free agents display
-                <em>implicit planning</em> in open-ended environments, and introduce a behavior-analysis toolkit that
-                reveals how policies reason and generalize.
-              </p>
-              <div class="tags"><span class="tag">JAX</span><span class="tag">reinforcement learning</span><span class="tag">HPC</span><span class="tag">statistics</span></div>
-              <div class="actions">
-                <a class="btn" href="https://arxiv.org/abs/2506.06981" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
-                  arXiv
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/torus-attractor.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">06</span> <span class="badge neutral">Thesis</span> 2025 · MSc Mathematics · NTNU</p>
+              <p class="paper-meta"><span class="num">08</span> <span class="badge neutral">Thesis</span> 2025 · MSc Mathematics · NTNU</p>
               <h3>Spatial Representation Learned in the Recurrent Memory of Artificial Neural Agents</h3>
               <p>
                 Grid-cell activity lives on a torus: two periodic phases that a moving agent has to integrate. I built
@@ -635,7 +696,7 @@
           <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/generalization-bounds.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">07</span> <span class="badge neutral">Project</span> 2024 · MIT</p>
+              <p class="paper-meta"><span class="num">09</span> <span class="badge neutral">Project</span> 2024 · MIT</p>
               <h3>Rethought Generalization: Empirical Analysis of Bounds for Compositionally Sparse Networks</h3>
               <p>
                 An empirical study of norm-based generalization bounds in CNNs under varying data sizes, random labels
@@ -656,7 +717,7 @@
           <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/snn-stdp.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">08</span> <span class="badge neutral">Project</span> 2025 · MIT</p>
+              <p class="paper-meta"><span class="num">10</span> <span class="badge neutral">Project</span> 2025 · MIT</p>
               <h3>Unsupervised Time Series Forecasting with Spiking Neural Networks leveraging STDP</h3>
               <p>
                 Spiking neural networks trained with STDP for time series forecasting, benchmarked against
@@ -676,7 +737,7 @@
           <article class="paper reveal">
             <div class="paper-thumb" style="background-image:url('/img/predator-prey.svg')"></div>
             <div class="paper-body">
-              <p class="paper-meta"><span class="num">09</span> <span class="badge neutral">Project</span> 2024 · Harvard University</p>
+              <p class="paper-meta"><span class="num">11</span> <span class="badge neutral">Project</span> 2024 · Harvard University</p>
               <h3>Deep Reinforcement Learning for Memory-Driven Navigation in Predator-Prey Environments</h3>
               <p>
                 A custom predator-prey grid world for evaluating memory in RL agents. LSTM-based agents outperformed
